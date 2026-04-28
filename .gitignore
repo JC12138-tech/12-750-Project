@@ -1,0 +1,5 @@
+progress_doc/
+references/
+output/
+__pycache__/
+*.pyc
